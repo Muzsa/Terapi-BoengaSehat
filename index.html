@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Klinik Terapi Tradisional Boenga Sehat — Landing Page</title>
+  <meta name="description" content="Klinik Terapi Tradisional Boenga Sehat — layanan terapi kejantanan, disfungsi ereksi, ejakulasi dini, & konseling. Terapis bersertifikat, metode tradisional aman." />
+  <meta name="theme-color" content="#0b6b4f" />
+
+  <!-- Fonts & icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <img src="https://i.postimg.cc/Y9cqcKvg/Screenshot-18.png" alt="Boenga Sehat logo" />
+        <div class="brand">
+          <h1>Klinik Boenga Sehat</h1>
+          <p class="muted">Terapi Tradisional & Vitalitas — Sejak 2018</p>
+        </div>
+      </div>
+      <nav>
+        <a class="muted-sm" href="#layanan">Layanan</a>
+        <a class="muted-sm" href="#testimoni">Testimoni</a>
+        <a class="muted-sm" href="#harga">Harga</a>
+        <a class="muted-sm" href="#kontak">Kontak</a>
+        <button class="btn" onclick="document.getElementById('kontak').scrollIntoView({behavior:'smooth'})">
+          <i class="fa-solid fa-phone"></i> Konsultasi
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ==== HERO ==== -->
+      <section class="hero">
+        <div class="hero-left">
+          <span class="kicker">TERAPI TRADISIONAL &AMAN</span>
+          <h2>Keharmonisan rumah tangga dimulai dari kesehatan & vitalitas.</h2>
+          <p class="lead">Solusi aman untuk disfungsi ereksi, ejakulasi dini, dan pemulihan vitalitas pria — terapi tradisional oleh tenaga ahli profesional. Konsultasi awal gratis.</p>
+
+          <div class="features">
+            <div class="feature"><i class="fa-solid fa-user-md"></i> Terapis Profesional & Bersertifikat</div>
+            <div class="feature"><i class="fa-solid fa-leaf"></i> Metode Alami & Herbal</div>
+            <div class="feature"><i class="fa-solid fa-shield-halved"></i> Privasi Terjaga</div>
+          </div>
+
+          <div class="hero-cta">
+            <button class="btn" onclick="openChat()"><i class="fa-brands fa-whatsapp"></i> Konsultasi WA</button>
+            <button class="btn secondary" onclick="document.getElementById('kontak').scrollIntoView({behavior:'smooth'})">Booking & Lokasi</button>
+          </div>
+
+          <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+            <div style="background:linear-gradient(90deg,#fff,#f8fffb);padding:10px;border-radius:10px;box-shadow:0 6px 20px rgba(6,96,82,0.06)">
+              <strong>Sejak 2018</strong><div class="muted-sm">Berkualitas & Teruji</div>
+            </div>
+            <div style="padding:10px;border-radius:10px;background:rgba(11,107,79,0.06);font-weight:700">Gratis konsultasi awal</div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="device" aria-hidden="true">
+            <div class="device-inner">
+              <div class="screen">
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                  <div>
+                    <div class="pill">Konsultasi Online</div>
+                  </div>
+                  <div class="small">Boenga Sehat</div>
+                </div>
+
+                <h3>Contoh Paket & Estimasi</h3>
+                <div style="display:flex;flex-direction:column;gap:8px;margin-top:6px">
+                  <div style="display:flex;justify-content:space-between;align-items:center">
+                    <span class="muted-sm">Paket Pemula (1x sesi)</span>
+                    <strong>Rp 650.000</strong>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;align-items:center">
+                    <span class="muted-sm">Paket Intensif (2x sesi)</span>
+                    <strong>Rp 1.150.000</strong>
+                  </div>
+                </div>
+
+                <div style="margin-top:auto;display:flex;gap:8px;align-items:center">
+                  <button class="btn" style="flex:1" onclick="openChat()">Hubungi via WA</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Layanan -->
+      <section id="layanan">
+        <div style="display:flex;justify-content:space-between;align-items:end">
+          <h3>Layanan Kami</h3>
+          <div class="smallcaps">Metode aman, alami, & privat</div>
+        </div>
+        <div class="cards" style="margin-top:12px">
+          <div class="card">
+            <h4>Terapi Vitalitas</h4>
+            <p class="muted">Kombinasi pijat, herbal, & konseling untuk meningkatkan stamina.</p>
+            <ul class="muted-sm">
+              <li>Durasi sesi: 45-60 menit</li>
+              <li>Rekomendasi: 1-2x sesi</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Disfungsi Ereksi</h4>
+            <p class="muted">Pendekatan tradisional yang dipadukan evaluasi medis ringkas.</p>
+            <ul class="muted-sm">
+              <li>Pemeriksaan awal</li>
+              <li>Paket pemulihan</li>
+              <li>Rekomendasi: 2-3x sesi</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Ejakulasi Dini</h4>
+            <p class="muted">Teknik relaksasi, dan dukungan herbal.</p>
+            <ul class="muted-sm">
+              <li>Program personal</li>
+              <li>Konsultasi & follow-up</li>
+              <li>Rekomendasi: 1-2x sesi</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing & Table -->
+      <section id="harga">
+        <h3>Harga & Paket</h3>
+        <p class="muted">Kisaran harga kami — transparan dan tanpa biaya tersembunyi.</p>
+
+        <div style="overflow:auto;margin-top:12px;background:transparent;padding:12px;border-radius:12px">
+          <table style="width:100%;border-collapse:collapse;min-width:700px;background:transparent">
+            <thead style="text-align:left;color:var(--muted);font-size:13px">
+              <tr>
+                <th>Paket</th>
+                <th>Deskripsi</th>
+                <th>Durasi</th>
+                <th>Harga</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="background:linear-gradient(180deg,rgba(255,255,255,0.9),#fff);border-radius:8px">
+                <td style="padding:12px">Paket Pemula</td>
+                <td style="padding:12px">1 sesi terapi & konsultasi</td>
+                <td style="padding:12px"> 45-60 menit</td>
+                <td style="padding:12px">Rp 650.000</td>
+              </tr>
+              <tr>
+                <td style="padding:12px">Paket Intensif</td>
+                <td style="padding:12px">2 sesi + rencana lanjutan</td>
+                <td style="padding:12px">2 x 45-60 menit</td>
+                <td style="padding:12px">Rp 1.150.000</td>
+              </tr>
+              <tr>
+                <td style="padding:12px">Konsultasi & Rekomendasi</td>
+                <td style="padding:12px">Sesi konsultasi awal + rencana</td>
+                <td style="padding:12px">1 x 30 menit</td>
+                <td style="padding:12px">Rp 150.000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="muted-sm" style="margin-top:8px">Catatan: Harga dapat berubah — hubungi nomor WhatsApp untuk estimasi final dan paket personal.</p>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimoni">
+        <h3>Testimoni Pasien</h3>
+        <div class="carousel">
+          <div class="carousel-track">
+            <img src="https://placehold.co/600x400?text=Testimoni+1" alt="Testimoni 1">
+            <img src="https://placehold.co/600x400?text=Testimoni+2" alt="Testimoni 2">
+            <img src="https://placehold.co/600x400?text=Testimoni+3" alt="Testimoni 3">
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="faq">
+        <h3>Pertanyaan yang Sering Diajukan (FAQ)</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px">
+          <div class="item">
+            <strong>Apa terapi ini aman?</strong>
+            <p class="muted">Iya. Kami menggunakan metode tradisional aman, ditangani terapis profesional. Konsultasi awal untuk memastikan tidak ada kontraindikasi.</p>
+          </div>
+          <div class="item">
+            <strong>Apakah ada efek samping?</strong>
+            <p class="muted">Efek samping jarang terjadi; tim akan menjelaskan potensi reaksi dari herbal jika digunakan. Selalu ada evaluasi risiko awal.</p>
+          </div>
+          <div class="item">
+            <strong>Berapa lama sampai terlihat perubahan?</strong>
+            <p class="muted">Tergantung masalah & kondisi pasien. Banyak pasien melihat perbaikan setelah 2-4 sesi, namun paket direkomendasikan untuk hasil optimal.</p>
+          </div>
+          <div class="item">
+            <strong>Apakah terapi privat?</strong>
+            <p class="muted">Iya — ruangan tertutup dan jadwal dibuat untuk menjaga privasi pasien.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="kontak">
+        <h3>Kontak & Booking</h3>
+        <div class="contact-grid" style="margin-top:12px">
+          <div>
+            <p class="muted">Isi form di samping atau hubungi langsung lewat WhatsApp untuk konsul awal gratis. Jika membutuhkan janji temu di lokasi, pilih cabang terdekat.</p>
+
+            <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+              <div class="card" style="min-width:240px">
+                <strong>Mojokerto</strong>
+                <div class="muted-sm">Jl. Imam Bonjol Gg 2 No 3, BelahanTengah-Mojosari — 085-855-161665</div>
+              </div>
+              <div class="card" style="min-width:240px">
+                <strong>Kediri</strong>
+                <div class="muted-sm">Jl. Ki Hajar Dewantara No.125 — 0821-3160-0782</div>
+              </div>
+              <div class="card" style="min-width:240px">
+                <strong>Tulungagung</strong>
+                <div class="muted-sm">Perumahan BMW Arjuna Blok 10 Salamrejo-Sambirobyong — 0856-4923-7262</div>
+              </div>
+            </div>
+
+            <div style="margin-top:18px">
+              <strong>Legal & Privasi</strong>
+              <p class="muted-sm">Data pasien disimpan aman & hanya digunakan untuk keperluan terapi.</p>
+            </div>
+          </div>
+
+          <aside>
+            <form id="contactForm" onsubmit="return handleSubmit(event)" style="display:flex;flex-direction:column;gap:8px">
+              <input type="text" id="name" placeholder="Nama (Inisial ok)" required />
+              <input type="tel" id="phone" placeholder="No. WhatsApp" required />
+              <select id="branch">
+                <option value="Mojokerto">Mojokerto</option>
+                <option value="Kediri">Kediri</option>
+                <option value="Tulungagung">Tulungagung</option>
+              </select>
+              <textarea id="note" placeholder="Keluhan singkat atau pesan (opsional)"></textarea>
+              <button class="btn" type="submit"><i class="fa-solid fa-paper-plane"></i> Kirim & Konsultasi</button>
+              <div id="formMsg" class="muted-sm" style="margin-top:6px"></div>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ==== FOOTER ==== -->
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>Boenga Sehat</strong>
+          <div class="muted-sm">© 2018 - <span id="year"></span> • Semua hak dilindungi</div>
+        </div>
+        <div class="social">
+          <a href="https://wa.me/6285855161665" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          
+          <a href="https://www.facebook.com/boengasehat" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://www.instagram.com/boengasehat" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@boengasehat" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Floating contact -->
+  <div class="floating">
+    <a class="wa" href="https://wa.me/6285855161665?text=Halo%20Boenga%20Sehat%2C%20saya%20mau%20konsultasi" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <i class="fa-brands fa-whatsapp fa-lg"></i>
+      <div style="display:none">WhatsApp</div>
+    </a>
+    
+  </div>
+
+  <!-- JS -->
+  <script src="script.js" defer></script>
+</body>
+</html>
